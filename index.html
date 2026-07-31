@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práticas de Manejo do Solo e Recuperação</title>
+    <style>
+        :root {
+            --primary-color: #2e7d32;
+            --secondary-color: #558b2f;
+            --bg-color: #f4f6f8;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 24px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            border-top: 5px solid var(--secondary-color);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+        }
+
+        .card h2 {
+            color: var(--primary-color);
+            font-size: 1.25rem;
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            margin: 0;
+            font-size: 0.95rem;
+            color: #555555;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #e8f5e9;
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 0.8rem;
+            padding: 4px 8px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>2. Práticas de Manejo do Solo e Recuperação</h1>
+        </header>
+
+        <main class="cards-grid">
+            
+            <article class="card">
+                <span class="tag">Manejo Integrado</span>
+                <h2>Sistema ILPF</h2>
+                <p><strong>Integração Lavoura-Pecuária-Floresta:</strong> Combina no mesmo espaço a produção de grãos, pecuária e árvores. Recupera solos degradados, gera sombra para o bem-estar animal e sequestra grande quantidade de carbono.</p>
+            </article>
+
+            <article class="card">
+                <span class="tag">Proteção do Solo</span>
+                <h2>Plantio Direto</h2>
+                <p>Técnica que cultiva a terra sem revolver o solo, mantendo a cobertura vegetal anterior (palhada). Protege contra erosão e retém a umidade da terra.</p>
+            </article>
+
+            <article class="card">
+                <span class="tag">Sustentabilidade</span>
+                <h2>Rotação de Culturas</h2>
+                <p>Alternância de diferentes espécies vegetais na mesma área, interrompendo ciclos de pragas e enriquecendo o solo naturalmente.</p>
+            </article>
+
+        </main>
+    </div>
+
+</body>
+</html>
